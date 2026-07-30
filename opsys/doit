@@ -1,0 +1,9 @@
+#!/bin/sh
+for i in $*
+do
+   cat $i | sed 's/00a0c8/ffffff/' | 
+   sed 's$\.\./$\.\./\.\./$' | 
+   sed 's/back.gif/previous.gif/' | 
+   sed 's/menu.gif/back.gif/' > temp   
+   mv temp $i
+done
